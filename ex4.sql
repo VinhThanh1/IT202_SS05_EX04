@@ -1,5 +1,5 @@
-create database session05_ex5;
-use session05_ex5;
+create database session05_ex4;
+use session05_ex4;
    
 --  So sánh
 /*
